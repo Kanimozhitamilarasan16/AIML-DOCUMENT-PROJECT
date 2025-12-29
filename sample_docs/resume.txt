@@ -1,0 +1,4 @@
+Name: John Doe
+Experience: 3 years in Software Development
+Skills: Python, Machine Learning, NLP
+Education: B.Tech in Computer Science

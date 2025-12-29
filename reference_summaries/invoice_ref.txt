@@ -1,0 +1,2 @@
+This invoice is issued to ABC Company for web development services.
+It includes invoice number 12345 dated 25-12-2025 with a total amount of $500.

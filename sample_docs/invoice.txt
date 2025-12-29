@@ -1,0 +1,13 @@
+Invoice Number: 12345
+Date: 25-12-2025
+
+Bill To:
+ABC Company
+
+Items:
+Web Development Service - $500
+
+Total Amount: $500
+
+Thank you for your business.
+

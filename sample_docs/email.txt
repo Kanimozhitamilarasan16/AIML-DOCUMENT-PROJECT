@@ -1,0 +1,10 @@
+From: manager@company.com
+To: employee@company.com
+Subject: Meeting Reminder
+
+Dear Team,
+
+This is a reminder for the project meeting scheduled tomorrow at 10 AM.
+
+Best regards,
+Manager
